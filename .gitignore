@@ -1,0 +1,5 @@
+venv/
+MySkinData/
+__pycache__/
+*.pyc
+*.keras
